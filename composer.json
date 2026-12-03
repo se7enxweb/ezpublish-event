@@ -1,7 +1,7 @@
 {
     "name": "xrow/ezpublish-event-ls",
     "description": "Event extension for eZ Publish",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
         {
@@ -15,6 +15,7 @@
         "solarium/solarium": "2.4.1"
     },
     "extra": {
+        "exponential": { "status": "approved" },
         "ezpublish-legacy-extension-name": "ezpublish-event"
     }
 }

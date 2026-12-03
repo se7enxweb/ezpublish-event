@@ -14,3 +14,5 @@ Limitaions
 ===
 
 * If an object state is changed, the state change has no effect on the event core.
+
+**Official status:** Officially Approved for Exponential 6.
