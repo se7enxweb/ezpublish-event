@@ -1,6 +1,6 @@
 {
-    "name": "xrow/ezpublish-event-ls",
-    "description": "Event extension for eZ Publish",
+    "name": "se7enxweb/ezpublish-event",
+    "description": "An event datatype for Exponential that handles one-day and multi-day events.",
     "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
